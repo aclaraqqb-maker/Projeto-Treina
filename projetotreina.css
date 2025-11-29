@@ -1,0 +1,119 @@
+:root {
+    --primary-blue: #ee2568; /* Azul Escuro do Logo */
+    --primary-orange: #0791e1; /* Laranja do Logo */
+    --bg-color: #f0f2f5;
+    --text-color: #333;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* --- Sidebar (Menu Lateral) --- */
+.sidebar {
+    height: 100vh;
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: white;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+    z-index: 1000;
+}
+
+.brand-section {
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.logo-sub {
+    display: block;
+    font-size: 10px;
+    color: var(--primary-orange);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: -5px;
+}
+
+.nav-link {
+    color: #666;
+    font-weight: 500;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: #e6f0ff;
+    color: var(--primary-blue);
+    border-right: 4px solid var(--primary-blue);
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 30px;
+}
+
+/* --- Cards do Dashboard (PDF Pag 14) --- */
+.card-metric {
+    border: none;
+    border-radius: 6px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    height: 120px;
+}
+
+.card-ranking { background-color: #b7f4b7; } /* Verde */
+.card-abertas { background-color: #afd3f3; } /* Azul */
+.card-atrasadas { background-color: #f8a0d7; } /* Vermelho */
+.card-entregues { background-color: #95f7f5; } /* Amarelo/Laranja */
+
+.metric-value { font-size: 3rem; font-weight: bold; position: absolute; right: 20px; bottom: 10px; }
+.metric-title { font-size: 1.1rem; font-weight: 600; padding: 15px; }
+
+/* --- Tabelas e Listas --- */
+.table-header-dark {
+    background-color: #222;
+    color: white;
+}
+.badge-custom { padding: 6px 12px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; }
+
+/* Status Cores */
+.bg-pendente { background-color: #f06ef9; color: white; }
+.bg-fazendo { background-color: #4ef0e2; color: white; } /* No PDF parece amarelo/laranja também */
+.bg-concluida { background-color: #affec4; color: white; }
+.bg-ativo { background-color: #9b86fb; color: white; }
+.bg-bloqueado { background-color: #f98593; color: white; }
+
+/* --- Login (PDF Pag 13) --- */
+.login-container {
+    height: 100vh;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #001f3f 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
